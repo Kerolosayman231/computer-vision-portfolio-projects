@@ -4,7 +4,7 @@
 
 Classifies paediatric chest X-rays as normal or pneumonia and shows which regions drove the decision. Most of the work went into the mistakes this dataset invites: patient leakage, class imbalance, and reporting accuracy instead of sensitivity and specificity.
 
-**Result:** _code complete and tested on synthetic data. The training run on Kaggle (`notebooks/tier3_kaggle.ipynb`) is queued, and the test-set metrics will be added here when it finishes._
+**Result:** on the official test set (624 X-rays: 234 normal, 390 pneumonia), EfficientNet-B0 reaches **ROC-AUC 0.961**. At the default 0.5 threshold it has **98.7% sensitivity and 78.2% specificity** (accuracy 91.0%, F1 0.932): it missed 5 of 390 pneumonia cases and flagged 51 of 234 normal X-rays. The threshold tuned on validation (0.285) did not carry over: it raised sensitivity only to 99.0% and cut specificity to 70.1%. This test set is known to differ from the training images, which this result reflects. The patient-grouped split kept every patient in only one split (4,652 train / 580 validation).
 
 ## What it does
 

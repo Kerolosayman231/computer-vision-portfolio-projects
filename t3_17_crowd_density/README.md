@@ -2,7 +2,7 @@
 
 Estimates how many people are in a photo by predicting a density map, a heatmap whose total is the count. It then labels the scene as safe, caution or overcrowded. Detecting each person fails once heads overlap, and density maps were designed for exactly that case.
 
-**Result:** on ShanghaiTech Part B, the classical regression baseline counts with a test **MAE of 49.7 people (RMSE 76.9)**. CSRNet-lite was down to a **validation MAE of 23.1** after 13 of 80 epochs in the first Kaggle run, about half the baseline's error. That run was cut off before the test-set evaluation (split 360 / 40 / 316), so the final test MAE will be added after the rerun with `notebooks/tier3_kaggle.ipynb`.
+**Result:** on the 316 ShanghaiTech Part B test images (9–578 people each), CSRNet-lite counts with an **MAE of 14.4 people (RMSE 19.7)**. The classical regression baseline gets an MAE of **49.7 (RMSE 76.9)**, so the CNN cuts the counting error by **71%**. The predicted crowd level (safe / caution / overcrowded) matches the level of the true count in **81.0%** of test images. Training ran 80 epochs (50 minutes on a Kaggle T4), and the checkpoint with the best validation MAE was kept.
 
 ## What it does
 

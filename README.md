@@ -9,11 +9,11 @@ All ten projects from the CSE381 Computer Vision capstone catalog (MSA Universit
 | 5 | 1 | [Bubble-sheet grader](t1_05_bubble_sheet_grader) | ArUco rectification, illumination-normalised ink mask, fill ratio, item analysis | 99.88% of 800 answers read correctly; 0 false flags |
 | 11 | 2 | [Camera ISP web demo](t2_11_isp_web_demo) | Bayer simulation, demosaicing, white balance, gamma, sensor noise, Gradio | bilinear demosaic within 0.4 dB of OpenCV's |
 | 12 | 2 | [AR exhibit guide](t2_12_ar_exhibit_guide) | Zhang calibration, ArUco, solvePnP (IPPE), projected info cards | calibration 0.41 px RMS; pose error median 5 mm |
-| 13 | 3 | [Leaf disease detector](t3_13_leaf_disease) | colour/LBP kNN baseline vs EfficientNet transfer learning, Grad-CAM | 98.4% test accuracy vs 77.0% for the baseline |
-| 14 | 3 | [Arabic handwriting](t3_14_arabic_ocr) | HOG kNN vs CNN from scratch vs ResNet18, connected-component segmentation | kNN 78.1% test; CNN 98.3% validation (interim) |
+| 13 | 3 | [Leaf disease detector](t3_13_leaf_disease) | colour/LBP kNN baseline vs EfficientNet transfer learning, Grad-CAM | 98.5% test accuracy vs 77.0% for the baseline |
+| 14 | 3 | [Arabic handwriting](t3_14_arabic_ocr) | HOG kNN vs CNN from scratch vs ResNet18, connected-component segmentation | 98.5% test accuracy vs 78.1% for HOG kNN |
 | 15 | 3 | [Deepfake frame detector](t3_15_deepfake_detector) | face crops, FFT baseline vs EfficientNet-B0 transfer learning, Grad-CAM (main capstone) | video ROC-AUC 0.92 vs 0.73 for the FFT baseline |
-| 17 | 3 | [Crowd density estimator](t3_17_crowd_density) | density maps, CSRNet-style dilated CNN, regression baseline | baseline test MAE 49.7; CNN validation MAE 23.1 (interim) |
-| 18 | 3 | [Chest X-ray screening](t3_18_chest_xray) | patient-grouped split, class weights, tuned threshold, occlusion + Grad-CAM | training run queued on Kaggle |
+| 17 | 3 | [Crowd density estimator](t3_17_crowd_density) | density maps, CSRNet-style dilated CNN, regression baseline | test MAE 14.4 people vs 49.7 for the baseline |
+| 18 | 3 | [Chest X-ray screening](t3_18_chest_xray) | patient-grouped split, class weights, tuned threshold, occlusion + Grad-CAM | ROC-AUC 0.961; 98.7% sensitivity, 78.2% specificity |
 
 Shared Tier 3 code (two-stage fine-tuning, metrics, Grad-CAM, occlusion) lives in [`t3_common/`](t3_common).
 
