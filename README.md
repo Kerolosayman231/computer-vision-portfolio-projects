@@ -1,6 +1,6 @@
 # Computer Vision Portfolio Projects
 
-Ten projects from the CSE381 Computer Vision capstone catalog (MSA University, Fall 2026): three from Tier 1, two from Tier 2 and five from Tier 3. Each folder is self-contained, with its own README, `requirements.txt`, tests and a one-line result.
+All ten projects from the CSE381 Computer Vision capstone catalog (MSA University, Fall 2026): three from Tier 1, two from Tier 2 and five from Tier 3. Everything is in this repo, one folder per project, and each folder is self-contained, with its own README, `requirements.txt`, tests and a one-line result.
 
 | # | Tier | Project | Core techniques | Result |
 |---|---|---|---|---|
@@ -11,7 +11,7 @@ Ten projects from the CSE381 Computer Vision capstone catalog (MSA University, F
 | 12 | 2 | [AR exhibit guide](t2_12_ar_exhibit_guide) | Zhang calibration, ArUco, solvePnP (IPPE), projected info cards | calibration 0.41 px RMS; pose error median 5 mm |
 | 13 | 3 | [Leaf disease detector](t3_13_leaf_disease) | colour/LBP kNN baseline vs EfficientNet transfer learning, Grad-CAM | pending Kaggle run |
 | 14 | 3 | [Arabic handwriting](t3_14_arabic_ocr) | HOG kNN vs CNN from scratch vs ResNet18, connected-component segmentation | pending Kaggle run |
-| 15 | 3 | [Deepfake frame detector](https://github.com/Kerolosayman231/computer-vision-project) | face crops, FFT baseline vs EfficientNet-B0 transfer learning, Grad-CAM (separate repo) | video ROC-AUC 0.92 vs 0.73 for the FFT baseline |
+| 15 | 3 | [Deepfake frame detector](t3_15_deepfake_detector) | face crops, FFT baseline vs EfficientNet-B0 transfer learning, Grad-CAM (main capstone) | video ROC-AUC 0.92 vs 0.73 for the FFT baseline |
 | 17 | 3 | [Crowd density estimator](t3_17_crowd_density) | density maps, CSRNet-style dilated CNN, regression baseline | pending Kaggle run |
 | 18 | 3 | [Chest X-ray screening](t3_18_chest_xray) | patient-grouped split, class weights, tuned threshold, occlusion + Grad-CAM | pending Kaggle run |
 
