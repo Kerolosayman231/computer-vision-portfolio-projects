@@ -2,7 +2,7 @@
 
 Estimates how many people are in a photo by predicting a density map, a heatmap whose total is the count. It then labels the scene as safe, caution or overcrowded. Detecting each person fails once heads overlap, and density maps were designed for exactly that case.
 
-**Result:** _pending the Kaggle GPU run (`notebooks/tier3_kaggle.ipynb`)._
+**Result:** on ShanghaiTech Part B, the classical regression baseline counts with a test **MAE of 49.7 people (RMSE 76.9)**. CSRNet-lite was down to a **validation MAE of 23.1** after 13 of 80 epochs in the first Kaggle run, about half the baseline's error. That run was cut off before the test-set evaluation (split 360 / 40 / 316), so the final test MAE will be added after the rerun with `notebooks/tier3_kaggle.ipynb`.
 
 ## What it does
 

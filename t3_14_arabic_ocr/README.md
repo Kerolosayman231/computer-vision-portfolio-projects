@@ -2,7 +2,7 @@
 
 Recognises the 28 handwritten Arabic letters, then reads short strings of letters by segmenting them first. Three models are compared on the same split: a classical one, a CNN built from scratch, and a pretrained network.
 
-**Result:** _pending the Kaggle GPU run (`notebooks/tier3_kaggle.ipynb`)._
+**Result:** kNN on HOG features scores **78.1%** on the 3,360 official test letters. The CNN trained from scratch reached **98.3% validation accuracy** by epoch 16 of 25 in the first Kaggle run (split 12,096 / 1,344 / 3,360). That run was cut off before the test-set evaluation and the ResNet18 comparison, so those numbers will be added after the rerun with `notebooks/tier3_kaggle.ipynb`.
 
 ## What it does
 

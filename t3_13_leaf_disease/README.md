@@ -2,7 +2,7 @@
 
 Photograph a plant leaf and get the likely disease out of 38 PlantVillage classes (14 crops), with a Grad-CAM heatmap showing which spots on the leaf drove the decision.
 
-**Result:** _pending the Kaggle GPU run (`notebooks/tier3_kaggle.ipynb`); the numbers and figures go here._
+**Result:** on the held-out test set (4,794 images, 38 classes), EfficientNet-B0 reaches **98.4% accuracy, macro-F1 0.983**. The colour + texture kNN baseline gets **77.0% (macro-F1 0.751)**, so transfer learning adds **21.4 accuracy points**. Run on a Kaggle T4 with up to 1,000 images per class (31,962 in total; split 22,374 / 4,794 / 4,794). The best validation epoch was the 5th of 6.
 
 ## What it does
 

@@ -4,7 +4,7 @@
 
 Classifies paediatric chest X-rays as normal or pneumonia and shows which regions drove the decision. Most of the work went into the mistakes this dataset invites: patient leakage, class imbalance, and reporting accuracy instead of sensitivity and specificity.
 
-**Result:** _pending the Kaggle GPU run (`notebooks/tier3_kaggle.ipynb`)._
+**Result:** _code complete and tested on synthetic data. The training run on Kaggle (`notebooks/tier3_kaggle.ipynb`) is queued, and the test-set metrics will be added here when it finishes._
 
 ## What it does
 
