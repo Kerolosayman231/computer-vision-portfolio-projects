@@ -1,0 +1,4 @@
+numpy==2.5.5
+opencv-python-headless==4.14.0.94
+gradio==6.34.0
+pytest==9.1.1

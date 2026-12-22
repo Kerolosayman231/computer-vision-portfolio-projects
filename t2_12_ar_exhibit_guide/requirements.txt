@@ -1,0 +1,4 @@
+numpy==2.5.5
+# The GUI build, so `run --show` can open a window. On a server use opencv-python-headless==4.14.0.94.
+opencv-python==4.14.0.94
+pytest==9.1.1
