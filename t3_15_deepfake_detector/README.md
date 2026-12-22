@@ -87,8 +87,6 @@ python main.py predict  my_clip.mp4 --checkpoint runs/effnet/best.pt --panel
 python app.py --checkpoint runs/effnet/best.pt              # web demo on http://127.0.0.1:7860
 ```
 
-*This project is also kept as its own repo, [computer-vision-project](https://github.com/Kerolosayman231/computer-vision-project), which is the copy the Kaggle notebook clones.*
-
 **No GPU?** Open `notebooks/train_kaggle.ipynb` on Kaggle (free GPU) and *Run all*. It
 runs the same commands and packages the results into `results.zip`.
 
